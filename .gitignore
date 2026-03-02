@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+config.json
+credentials.json
+hiring_tracker.xlsx
+.DS_Store
+venv/
+*.egg-info/
+dist/
+.idea/
+.vscode/
